@@ -1,0 +1,21 @@
+:root{--s:#66806c;--c:#a9744f;--g:#77756f}
+*{box-sizing:border-box}
+body{margin:0;background:#f7f4ee;color:#282a27;font:16px/1.45 -apple-system,system-ui,sans-serif;padding:env(safe-area-inset-top) 16px calc(90px + env(safe-area-inset-bottom));max-width:560px;margin:auto}
+h1{letter-spacing:.12em;margin:18px 0 0}header p{margin:0 0 16px;color:var(--g)}h2{font-size:1.1rem;margin:0 0 8px}
+.card,dialog{background:#fff;border-radius:22px;padding:18px;margin-bottom:14px;border:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.big{font-size:3rem;font-weight:700;margin:4px 0;color:var(--s)}.cig .big,.cig b{color:var(--c)}
+small,.g{color:var(--g)}
+button,input,select,textarea{font:inherit;font-size:16px;min-height:46px;border-radius:14px;border:1px solid #ddd9d0;padding:8px 14px;background:#fff;color:inherit}
+.main{width:100%;background:var(--s);border-color:var(--s);color:#fff;font-weight:600}.cig .main{background:var(--c);border-color:var(--c)}
+.tap{min-height:92px;font-size:1.15rem}.tap:active{transform:scale(.95)}.tap{transition:transform .12s}
+label{display:block;margin:10px 0;color:var(--g)}label>*{display:block;width:100%;color:#282a27}
+dialog{width:90%}dialog button{width:100%;margin-top:8px}
+.row{display:flex;gap:8px;align-items:center;margin:8px 0}.row span{flex:1}
+.on{background:#e4ebe4;border-color:var(--s)}
+.chart{display:flex;align-items:flex-end;gap:2px;height:110px}.chart i{flex:1;background:var(--s);border-radius:4px 4px 0 0}.cig .chart i{background:var(--c)}
+.axis{display:flex;justify-content:space-between;font-size:.75rem;color:var(--g)}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:#fff;padding:4px 4px env(safe-area-inset-bottom);border-top:1px solid #e8e4db}
+nav button{flex:1;border:0;padding:4px 0;font-size:11px;line-height:1.6}
+#toast{position:fixed;bottom:100px;left:50%;translate:-50%;background:#282a27;color:#fff;padding:8px 16px;border-radius:20px;opacity:0;pointer-events:none;transition:opacity .25s;white-space:nowrap}
+#toast.show{opacity:1}a{color:var(--s)}li{margin-bottom:6px}
